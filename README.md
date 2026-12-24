@@ -6,9 +6,6 @@ To complement or correct it, please contact me at holger-at-it-caesar.com or vis
 # Dataset importance
 ![Dataset importance plot](Dataset_importance.png "Dataset importance plot")
 
-# Details
-For details which paper uses which dataset, please open the [Google Drive document](https://docs.google.com/spreadsheets/d/1r1PNqpcNyo3E8enQdBz-zze7nMiOUd4lb890WPh7aII/edit?usp=sharing).
-
 # Survey papers
 - [RTSeg: Real-time Semantic Segmentation Comparative Study](https://arxiv.org/abs/1803.02758)
 - [Indoor Scene Understanding in 2.5/3D: A Survey](https://arxiv.org/abs/1803.03352)
