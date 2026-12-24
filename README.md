@@ -4,7 +4,7 @@ This site is maintained by Holger Caesar. From March 15, 2018, it will not be up
 To complement or correct it, please contact me at holger-at-it-caesar.com or visit [it-caesar.com](http://www.it-caesar.com). Also checkout [really-awesome-gan](https://github.com/nightrome/really-awesome-gan) and our [COCO-Stuff dataset](https://github.com/nightrome/cocostuff).
 
 # Dataset importance
-![Dataset importance plot](http://www.it-caesar.com/github/Dataset_importance.png?raw=true "Dataset importance plot")
+![Dataset importance plot](Dataset_importance.png "Dataset importance plot")
 
 # Details
 For details which paper uses which dataset, please open the [Google Drive document](https://docs.google.com/spreadsheets/d/1r1PNqpcNyo3E8enQdBz-zze7nMiOUd4lb890WPh7aII/edit?usp=sharing).
